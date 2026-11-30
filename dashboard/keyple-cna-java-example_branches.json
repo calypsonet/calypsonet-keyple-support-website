@@ -1,11 +1,32 @@
 [
   {
+    "name": "chore/update-licenses-dependencies",
+    "commit": {
+      "sha": "d44ba7aa85047021ffd156da0428718f7dad7c44",
+      "url": "https://api.github.com/repos/calypsonet/keyple-cna-java-example/commits/d44ba7aa85047021ffd156da0428718f7dad7c44"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [
+
+        ],
+        "checks": [
+
+        ]
+      }
+    },
+    "protection_url": "https://api.github.com/repos/calypsonet/keyple-cna-java-example/branches/chore/update-licenses-dependencies/protection"
+  },
+  {
     "name": "main",
     "commit": {
       "sha": "3ff02c5d2e77330f131afdec299ec592df7a0075",
       "url": "https://api.github.com/repos/calypsonet/keyple-cna-java-example/commits/3ff02c5d2e77330f131afdec299ec592df7a0075"
     },
-    "protected": false,
+    "protected": true,
     "protection": {
       "enabled": false,
       "required_status_checks": {

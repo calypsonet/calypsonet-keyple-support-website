@@ -2,27 +2,27 @@
   "total_count": 1,
   "check_runs": [
     {
-      "id": 137105419580,
+      "id": 141245997053,
       "name": "cleanup",
-      "node_id": "CR_kwDOM-66zM8AAAAf7B6tPA",
+      "node_id": "CR_kwDOM-66zM8AAAAg4urf_Q",
       "head_sha": "eaeff293478abd294cac2c9cb5b6677136c82d08",
-      "external_id": "ba5d871f-b05b-5d18-9e42-26d409cd233a",
-      "url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-card-perso-app/check-runs/137105419580",
-      "html_url": "https://github.com/calypsonet-member/cna-tool-basic-card-perso-app/actions/runs/44988897056/job/137105419580",
-      "details_url": "https://github.com/calypsonet-member/cna-tool-basic-card-perso-app/actions/runs/44988897056/job/137105419580",
+      "external_id": "6ef4f1d9-cbbe-5f90-8c13-1d5ed33016b7",
+      "url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-card-perso-app/check-runs/141245997053",
+      "html_url": "https://github.com/calypsonet-member/cna-tool-basic-card-perso-app/actions/runs/46230823898/job/141245997053",
+      "details_url": "https://github.com/calypsonet-member/cna-tool-basic-card-perso-app/actions/runs/46230823898/job/141245997053",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-22T05:19:26Z",
-      "completed_at": "2026-11-22T05:19:35Z",
+      "started_at": "2026-11-29T05:50:00Z",
+      "completed_at": "2026-11-29T05:50:12Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 1,
-        "annotations_url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-card-perso-app/check-runs/137105419580/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-card-perso-app/check-runs/141245997053/annotations"
       },
       "check_suite": {
-        "id": 121755522374
+        "id": 125059393726
       },
       "app": {
         "id": 15368,

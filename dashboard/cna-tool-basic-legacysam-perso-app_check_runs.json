@@ -2,27 +2,27 @@
   "total_count": 1,
   "check_runs": [
     {
-      "id": 137110538526,
+      "id": 141252070546,
       "name": "cleanup",
-      "node_id": "CR_kwDOM-7Aqs8AAAAf7GzJHg",
+      "node_id": "CR_kwDOM-7Aqs8AAAAg40eMkg",
       "head_sha": "a13d560cb0153cb8bd465c36f626352273ced3a4",
-      "external_id": "0f762ede-e0f3-5137-aec8-2cfd46655c2f",
-      "url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-legacysam-perso-app/check-runs/137110538526",
-      "html_url": "https://github.com/calypsonet-member/cna-tool-basic-legacysam-perso-app/actions/runs/44990583339/job/137110538526",
-      "details_url": "https://github.com/calypsonet-member/cna-tool-basic-legacysam-perso-app/actions/runs/44990583339/job/137110538526",
+      "external_id": "df50bb04-6a39-5797-9727-4c68265003ca",
+      "url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-legacysam-perso-app/check-runs/141252070546",
+      "html_url": "https://github.com/calypsonet-member/cna-tool-basic-legacysam-perso-app/actions/runs/46232779081/job/141252070546",
+      "details_url": "https://github.com/calypsonet-member/cna-tool-basic-legacysam-perso-app/actions/runs/46232779081/job/141252070546",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-22T05:42:51Z",
-      "completed_at": "2026-11-22T05:43:03Z",
+      "started_at": "2026-11-29T06:17:06Z",
+      "completed_at": "2026-11-29T06:17:16Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 1,
-        "annotations_url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-legacysam-perso-app/check-runs/137110538526/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet-member/cna-tool-basic-legacysam-perso-app/check-runs/141252070546/annotations"
       },
       "check_suite": {
-        "id": 121759919077
+        "id": 125064697296
       },
       "app": {
         "id": 15368,

@@ -1,28 +1,28 @@
 {
-  "total_count": 10,
+  "total_count": 11,
   "check_runs": [
     {
-      "id": 136211935136,
-      "name": "Sales Interop (KMP, macOS) / release-kmp-desktop",
-      "node_id": "CR_kwDOPR5Tt88AAAAftt0voA",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "7fcc5eb5-4d49-58d0-899c-a4bb686e5b03",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211935136",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211935136",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211935136",
+      "id": 141797157818,
+      "name": "Sales (.NET/Windows) / ci-dotnet",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8Trug",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "198923e6-332f-5901-80ef-6c222d8243fd",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797157818",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797157818",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797157818",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:32:58Z",
-      "completed_at": "2026-11-20T09:37:29Z",
+      "started_at": "2026-11-30T10:33:26Z",
+      "completed_at": "2026-11-30T10:33:57Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211935136/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797157818/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -119,27 +119,27 @@
       ]
     },
     {
-      "id": 136211929000,
-      "name": "Functional documentation (PDF, HTML) / release-asciidoc",
-      "node_id": "CR_kwDOPR5Tt88AAAAftt0XqA",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "20cc5280-239b-5492-bc23-756664e82741",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211929000",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211929000",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211929000",
+      "id": 141797151216,
+      "name": "Sales Interop (KMP, iOS-Arm64/macOS) / ci-kmp-ios",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8TR8A",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "380a9cc3-3cd4-5cbe-9b0a-b4bff4aef695",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797151216",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797151216",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797151216",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:31:30Z",
+      "started_at": "2026-11-30T10:33:27Z",
+      "completed_at": "2026-11-30T10:44:58Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211929000/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797151216/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -236,27 +236,27 @@
       ]
     },
     {
-      "id": 136211923432,
-      "name": "Sales (.NET/Windows) / release-dotnet",
-      "node_id": "CR_kwDOPR5Tt88AAAAftt0B6A",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "d39e6b5c-abe2-58d6-a402-9924237a9a12",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211923432",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211923432",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211923432",
+      "id": 141797144964,
+      "name": "Sales Interop (KMP, iOS-SimulatorArm64/macOS) / ci-kmp-ios",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8S5hA",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "30b63d88-e62b-5979-add8-cb480e36183a",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797144964",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797144964",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797144964",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:31:22Z",
+      "started_at": "2026-11-30T10:33:28Z",
+      "completed_at": "2026-11-30T10:45:45Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211923432/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797144964/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -353,27 +353,27 @@
       ]
     },
     {
-      "id": 136211861624,
-      "name": "Sales Interop (KMP, Linux) / release-kmp-desktop",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwQeA",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "eb03140e-7260-5096-abc9-19fa2b99be9b",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861624",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861624",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861624",
+      "id": 141797143256,
+      "name": "Sales Server (Java+Node) / ci-java-node",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8Sy2A",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "6db6a23e-7cbe-52ea-a123-a9b31cc494f3",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797143256",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797143256",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797143256",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:53Z",
-      "completed_at": "2026-11-20T09:33:33Z",
+      "started_at": "2026-11-30T10:33:25Z",
+      "completed_at": "2026-11-30T10:35:10Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861624/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797143256/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -470,27 +470,27 @@
       ]
     },
     {
-      "id": 136211861344,
-      "name": "Validation (Android) / release-android",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwPYA",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "3198f040-d6f0-544c-af9f-cec54322347b",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861344",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861344",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861344",
+      "id": 141797142781,
+      "name": "Sales (Android) / ci-android",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8Sw_Q",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "b00e213a-d241-54c3-85e8-b8a292018e74",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797142781",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797142781",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797142781",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:33:36Z",
+      "started_at": "2026-11-30T10:33:25Z",
+      "completed_at": "2026-11-30T10:35:46Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861344/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797142781/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -587,27 +587,27 @@
       ]
     },
     {
-      "id": 136211861271,
-      "name": "Sales Interop (KMP, Windows) / release-kmp-desktop",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwPFw",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "461e1517-6d3c-5c47-a1b2-32ab5e8e56da",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861271",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861271",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211861271",
+      "id": 141797134765,
+      "name": "Inspection (Android) / ci-android",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8SRrQ",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "e51b1ec9-08b2-5315-9ca7-f4569dc04e83",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797134765",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797134765",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797134765",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:53Z",
-      "completed_at": "2026-11-20T09:34:40Z",
+      "started_at": "2026-11-30T10:33:26Z",
+      "completed_at": "2026-11-30T10:35:32Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211861271/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797134765/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -704,27 +704,27 @@
       ]
     },
     {
-      "id": 136211860665,
-      "name": "Inspection (Android) / release-android",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwMuQ",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "1fd3df27-16ea-57f5-a84e-eed37706c517",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211860665",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211860665",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211860665",
+      "id": 141797133753,
+      "name": "Functional documentation (PDF, HTML) / ci-asciidoc",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8SNuQ",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "0725664d-d182-51dc-937d-b9967eb7ca48",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797133753",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797133753",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797133753",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:33:22Z",
+      "started_at": "2026-11-30T10:33:26Z",
+      "completed_at": "2026-11-30T10:34:03Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211860665/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797133753/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -821,27 +821,27 @@
       ]
     },
     {
-      "id": 136211860536,
-      "name": "Sales Server (Java+Node) / release-java-node",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwMOA",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "339bcb8e-a1f8-5081-b139-788e2404dedb",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211860536",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211860536",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211860536",
+      "id": 141797073789,
+      "name": "Twin files (Android)",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8OjfQ",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "2d1546f1-fb99-58e2-aa2f-5129dbd28b5c",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797073789",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797073789",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797073789",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:32:54Z",
+      "started_at": "2026-11-30T10:33:25Z",
+      "completed_at": "2026-11-30T10:33:30Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211860536/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797073789/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -938,27 +938,27 @@
       ]
     },
     {
-      "id": 136211859702,
-      "name": "Sales Interop (KMP, Android) / release-android",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwI9g",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "428b5b69-f888-5619-8d22-7e141b58ee81",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211859702",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211859702",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211859702",
+      "id": 141797073041,
+      "name": "Sales Interop (KMP, Android/macOS) / ci-android",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8OgkQ",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "6dd42820-3c73-5de3-a2e5-62e27d705990",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797073041",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797073041",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797073041",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:30:52Z",
-      "completed_at": "2026-11-20T09:33:53Z",
+      "started_at": "2026-11-30T10:33:27Z",
+      "completed_at": "2026-11-30T10:38:52Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211859702/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797073041/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
@@ -1055,27 +1055,144 @@
       ]
     },
     {
-      "id": 136211858214,
-      "name": "Sales (Android) / release-android",
-      "node_id": "CR_kwDOPR5Tt88AAAAfttwDJg",
-      "head_sha": "e95514da21d119b28346c14f2837810276b6e890",
-      "external_id": "d2d65f5a-291b-5552-8612-3b44c77302c7",
-      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211858214",
-      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211858214",
-      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/44711346607/job/136211858214",
+      "id": 141797072338,
+      "name": "Log and exception messages (all components)",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8Od0g",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "ce5e92d5-8be8-51c9-a3a2-2b3aeafb97b0",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797072338",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797072338",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797072338",
       "status": "completed",
       "conclusion": "success",
-      "started_at": "2026-11-20T09:48:15Z",
-      "completed_at": "2026-11-20T09:50:44Z",
+      "started_at": "2026-11-30T10:33:26Z",
+      "completed_at": "2026-11-30T10:33:31Z",
       "output": {
         "title": null,
         "summary": null,
         "text": null,
         "annotations_count": 0,
-        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/136211858214/annotations"
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797072338/annotations"
       },
       "check_suite": {
-        "id": 121021904032
+        "id": 125505781220
+      },
+      "app": {
+        "id": 15368,
+        "client_id": "Iv1.05c79e9ad1f6bdfa",
+        "slug": "github-actions",
+        "node_id": "MDM6QXBwMTUzNjg=",
+        "owner": {
+          "login": "github",
+          "id": 9919,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github",
+          "html_url": "https://github.com/github",
+          "followers_url": "https://api.github.com/users/github/followers",
+          "following_url": "https://api.github.com/users/github/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+          "organizations_url": "https://api.github.com/users/github/orgs",
+          "repos_url": "https://api.github.com/users/github/repos",
+          "events_url": "https://api.github.com/users/github/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "name": "GitHub Actions",
+        "description": "Automate your workflow from idea to production",
+        "external_url": "https://help.github.com/en/actions",
+        "html_url": "https://github.com/apps/github-actions",
+        "created_at": "2018-07-30T09:30:17Z",
+        "updated_at": "2026-06-18T16:17:48Z",
+        "permissions": {
+          "actions": "write",
+          "administration": "read",
+          "artifact_metadata": "write",
+          "attestations": "write",
+          "checks": "write",
+          "code_quality": "write",
+          "contents": "write",
+          "copilot_requests": "write",
+          "deployments": "write",
+          "discussions": "write",
+          "drives": "write",
+          "issues": "write",
+          "merge_queues": "write",
+          "metadata": "read",
+          "models": "read",
+          "packages": "write",
+          "pages": "write",
+          "pull_requests": "write",
+          "repository_hooks": "write",
+          "repository_projects": "write",
+          "security_events": "write",
+          "statuses": "write",
+          "vulnerability_alerts": "read"
+        },
+        "events": [
+          "branch_protection_rule",
+          "check_run",
+          "check_suite",
+          "create",
+          "delete",
+          "deployment",
+          "deployment_status",
+          "discussion",
+          "discussion_comment",
+          "fork",
+          "gollum",
+          "issues",
+          "issue_comment",
+          "label",
+          "merge_group",
+          "milestone",
+          "page_build",
+          "public",
+          "pull_request",
+          "pull_request_review",
+          "pull_request_review_comment",
+          "push",
+          "registry_package",
+          "release",
+          "repository",
+          "repository_dispatch",
+          "status",
+          "watch",
+          "workflow_dispatch",
+          "workflow_run"
+        ]
+      },
+      "pull_requests": [
+
+      ]
+    },
+    {
+      "id": 141797070465,
+      "name": "Validation (Android) / ci-android",
+      "node_id": "CR_kwDOPR5Tt88AAAAhA8OWgQ",
+      "head_sha": "e5ccf41306ea4fa08efa099b003e530efcd80c70",
+      "external_id": "e53f23e7-1005-5904-8c6e-314c60b11b85",
+      "url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797070465",
+      "html_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797070465",
+      "details_url": "https://github.com/calypsonet/keyple-demo-ticketing/actions/runs/46401098017/job/141797070465",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T10:51:34Z",
+      "completed_at": "2026-11-30T10:53:29Z",
+      "output": {
+        "title": null,
+        "summary": null,
+        "text": null,
+        "annotations_count": 0,
+        "annotations_url": "https://api.github.com/repos/calypsonet/keyple-demo-ticketing/check-runs/141797070465/annotations"
+      },
+      "check_suite": {
+        "id": 125505781220
       },
       "app": {
         "id": 15368,
