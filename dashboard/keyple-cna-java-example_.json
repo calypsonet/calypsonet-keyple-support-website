@@ -127,6 +127,23 @@
   "squash_merge_commit_title": "PR_TITLE",
   "merge_commit_message": "PR_TITLE",
   "merge_commit_title": "MERGE_MESSAGE",
+  "security_and_analysis": {
+    "secret_scanning": {
+      "status": "disabled"
+    },
+    "secret_scanning_push_protection": {
+      "status": "disabled"
+    },
+    "dependabot_security_updates": {
+      "status": "disabled"
+    },
+    "secret_scanning_non_provider_patterns": {
+      "status": "disabled"
+    },
+    "secret_scanning_validity_checks": {
+      "status": "disabled"
+    }
+  },
   "custom_properties": {
 
   },
@@ -150,23 +167,6 @@
     "type": "Organization",
     "user_view_type": "public",
     "site_admin": false
-  },
-  "security_and_analysis": {
-    "secret_scanning": {
-      "status": "disabled"
-    },
-    "secret_scanning_push_protection": {
-      "status": "disabled"
-    },
-    "dependabot_security_updates": {
-      "status": "disabled"
-    },
-    "secret_scanning_non_provider_patterns": {
-      "status": "disabled"
-    },
-    "secret_scanning_validity_checks": {
-      "status": "disabled"
-    }
   },
   "network_count": 0,
   "subscribers_count": 1
